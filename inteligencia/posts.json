@@ -10,33 +10,6 @@
       "tags": "cultura empresarial, resultados financeiros, engajamento, diversidade, inclusão"
     },
     {
-      "slug": "consultoria-automacao-ia-londrina-parana",
-      "title": "Consultoria de Automação com IA em Londrina, Paraná: Potencialize sua PME",
-      "excerpt": "A automação com IA é uma ferramenta poderosa para PMEs em Londrina. Entenda como ela pode ajudar seu negócio a escalar sem a necessidade de mais contratações.",
-      "frente": "tecnologia e inovação",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-10-19",
-      "tags": "automação, IA, PME, Londrina, consultoria"
-    },
-    {
-      "slug": "automacao-ia-londrina",
-      "title": "Como a Automação com IA Pode Transformar Empresas em Londrina",
-      "excerpt": "A automação com IA está revolucionando o mercado de trabalho em Londrina. Descubra como sua empresa pode se beneficiar dessa tecnologia inovadora.",
-      "frente": "tecnologia e inovação",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-10-19",
-      "tags": "automação, IA, Londrina, PMEs, tecnologia"
-    },
-    {
-      "slug": "como-consultoria-automacao-ia-transformar-pequenas-empresas-brasil",
-      "title": "Como a Consultoria em Automação com IA Pode Transformar Pequenas Empresas no Brasil",
-      "excerpt": "A automação com IA é uma ferramenta poderosa para pequenas empresas no Brasil. Conheça como ela pode otimizar processos e aumentar a produtividade.",
-      "frente": "tecnologia e negócios",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-10-19",
-      "tags": "automação, IA, pequenas empresas, consultoria, transformação digital"
-    },
-    {
       "slug": "como-criar-programas-de-desenvolvimento-organizacional-que-geram-resultado",
       "title": "Programas Eficazes de Desenvolvimento Organizacional",
       "excerpt": "Descubra como implementar programas de desenvolvimento organizacional que realmente geram resultados consistentes e sustentáveis.",
@@ -55,33 +28,6 @@
       "tags": "riscos psicossociais, NR1, saúde mental, gestão de pessoas, segurança do trabalho"
     },
     {
-      "slug": "fornecedor-automacao-ia-pmes",
-      "title": "Fornecedor de Automação com Inteligência Artificial para PMEs: Como Escolher o Melhor",
-      "excerpt": "Entenda a importância da automação com IA para PMEs e saiba como escolher o fornecedor certo. Aumente a eficiência do seu negócio com as melhores soluções.",
-      "frente": "tecnologia e inovação",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-08-17",
-      "tags": "automação, inteligência artificial, PMEs"
-    },
-    {
-      "slug": "escolher-empresa-automacao-ia-londrina",
-      "title": "Como Escolher uma Empresa de Automação com IA em Londrina",
-      "excerpt": "Automação com IA é uma chave para o crescimento das PMEs. Aprenda a selecionar a empresa certa em Londrina para impulsionar seu negócio.",
-      "frente": "tecnologia e inovação",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-08-17",
-      "tags": "automação, IA, Londrina"
-    },
-    {
-      "slug": "como-processar-pagamentos-parcelados-para-infoprodutos-premium",
-      "title": "Processamento de Pagamentos Parcelados para Infoprodutos Premium",
-      "excerpt": "Descubra como implementar pagamentos parcelados para infoprodutos de alto valor com eficácia.",
-      "frente": "zpay",
-      "author": "João Vitor Pelizer",
-      "date": "2026-08-14",
-      "tags": "pagamentos, infoprodutos, e-commerce, compliance, consultoria"
-    },
-    {
       "slug": "backoffice-automatizado-como-eliminar-tarefas-manuais-no-pos-venda",
       "title": "Backoffice automatizado: como eliminar tarefas manuais",
       "excerpt": "Descubra como a automação no backoffice pode otimizar o pós-venda em clínicas e empresas.",
@@ -94,7 +40,7 @@
       "slug": "n8n-vs-langflow-vs-dify-qual-plataforma-de-automacao-open-source-escolher",
       "title": "n8n vs Langflow vs Dify: qual plataforma de automação escolher?",
       "excerpt": "Compare n8n, Langflow e Dify para descobrir qual plataforma open source atende melhor suas necessidades de automação.",
-      "frente": "github-trends",
+      "frente": "ia",
       "author": "João Vitor Pelizer",
       "date": "2026-08-07",
       "tags": "automação, open source, n8n, Langflow, Dify"
@@ -103,46 +49,19 @@
       "slug": "por-que-ias-alucinam-causas-consequencias-e-como-mitigar-nos-negocios",
       "title": "Por que IAs alucinam: causas e mitigações nos negócios",
       "excerpt": "Entenda as causas das alucinações em IA e como mitigá-las nos negócios.",
-      "frente": "ia-curiosidades",
+      "frente": "ia",
       "author": "Pedro Augusto Ferreira",
       "date": "2026-08-04",
       "tags": "Inteligência Artificial, Alucinações em IA, Mitigação, Negócios, Dados"
     },
     {
-      "slug": "como-escolher-empresa-automacao-ia-londrina",
-      "title": "Como Escolher uma Empresa de Automação com IA em Londrina",
-      "excerpt": "A automação com IA é essencial para PMEs que desejam escalar suas operações. Neste artigo, entenda como escolher a melhor empresa em Londrina.",
-      "frente": "tecnologia",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-08-03",
-      "tags": "automação, IA, PMEs, Londrina"
-    },
-    {
       "slug": "gemini-cli-vs-claude-code-qual-ferramenta-de-ia-escolher-para-desenvolvimento",
       "title": "Gemini CLI vs Claude Code: qual ferramenta de IA escolher?",
       "excerpt": "Compare Gemini CLI e Claude Code para otimizar seu desenvolvimento com IA e tome uma decisão informada.",
-      "frente": "ia-tools",
+      "frente": "ia",
       "author": "João Vitor Pelizer",
       "date": "2026-07-31",
       "tags": "IA, Desenvolvimento, Gemini CLI, Claude Code, Ferramentas de Software"
-    },
-    {
-      "slug": "trafego-pago-para-lancamentos-meta-ads-vs-google-ads-para-infoprodutores",
-      "title": "Tráfego Pago para Lançamentos: Meta Ads vs Google Ads",
-      "excerpt": "Compare estratégias de Meta Ads e Google Ads para infoprodutores e crie campanhas eficazes.",
-      "frente": "lancamentos",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-28",
-      "tags": "Meta Ads, Google Ads, tráfego pago, lançamentos, marketing digital"
-    },
-    {
-      "slug": "automacao-ia-pequenas-empresas-brasil",
-      "title": "Transformação Digital: Como a Automação com IA Pode Impulsionar Pequenas Empresas no Brasil",
-      "excerpt": "A automação com IA é uma aliada poderosa para pequenas empresas que buscam crescimento. Conheça como implementar essa tecnologia pode transformar o seu negócio.",
-      "frente": "tecnologia e negócios",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-27",
-      "tags": "automação, IA, pequenas empresas, transformação digital, eficiência"
     },
     {
       "slug": "bem-estar-corporativo-como-vantagem-competitiva-dados-e-estrategias-praticas",
@@ -154,24 +73,6 @@
       "tags": "bem-estar, produtividade, saúde mental, vantagem competitiva, liderança"
     },
     {
-      "slug": "fornecedor-automacao-ia-pme",
-      "title": "Como Escolher um Fornecedor de Automação com Inteligência Artificial para PMEs",
-      "excerpt": "Neste artigo, abordamos a importância da automação com IA para PMEs e como escolher um fornecedor adequado. Entenda como soluções sob medida podem alavancar sua empresa.",
-      "frente": "tecnologia e inovação",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-20",
-      "tags": "automação, inteligência artificial, PMEs"
-    },
-    {
-      "slug": "checkout-no-whatsapp-por-que-converte-melhor-que-landing-pages-tradicionais",
-      "title": "Checkout no WhatsApp: A Nova Fronteira da Conversão",
-      "excerpt": "Entenda por que o checkout no WhatsApp supera landing pages tradicionais na conversão de vendas high ticket.",
-      "frente": "zpay",
-      "author": "João Vitor Pelizer",
-      "date": "2026-07-17",
-      "tags": "WhatsApp, alta conversão, vendas, checkout, marketing digital"
-    },
-    {
       "slug": "n8n-vs-make-qual-plataforma-de-automacao-escolher-para-sua-empresa",
       "title": "n8n vs Make: qual plataforma de automação escolher?",
       "excerpt": "Descubra qual plataforma de automação, n8n ou Make, é a melhor escolha para sua clínica ou negócio.",
@@ -181,37 +82,10 @@
       "tags": "automação, n8n, Make, eficiência operacional, tecnologia"
     },
     {
-      "slug": "fornecedor-automacao-inteligencia-artificial-pme",
-      "title": "Fornecedor de Automação com Inteligência Artificial para PMEs: O Que Você Precisa Saber",
-      "excerpt": "Automação com inteligência artificial é uma solução cada vez mais acessível para PMEs. Entenda como escolher o fornecedor certo pode impulsionar o seu negócio.",
-      "frente": "tecnologia e negócios",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-13",
-      "tags": "automação, inteligência artificial, PMEs, tecnologia, negócios"
-    },
-    {
-      "slug": "consultoria-automacao-ia-londrina",
-      "title": "Consultoria de Automação com IA em Londrina: Soluções para PMEs",
-      "excerpt": "Automatizar processos é essencial para o crescimento de PMEs. Descubra como a consultoria de automação com IA pode ajudar seu negócio em Londrina.",
-      "frente": "tecnologia e negócios",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-13",
-      "tags": "automação, IA, PME, Londrina"
-    },
-    {
-      "slug": "empresa-automacao-ia-londrina",
-      "title": "Como Escolher uma Empresa de Automação com IA em Londrina",
-      "excerpt": "A automação com IA pode transformar a gestão das PMEs em Londrina. Neste artigo, você aprenderá como escolher a empresa ideal para suas necessidades.",
-      "frente": "tecnologia e negócios",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-13",
-      "tags": "automação, IA, PMEs, Londrina"
-    },
-    {
       "slug": "os-repositorios-open-source-mais-impactantes-de-2026-e-o-que-aprender-com-eles",
       "title": "Repositórios Open Source Impactantes de 2026",
       "excerpt": "Descubra os repositórios open source que estão moldando o futuro da tecnologia em 2026 e insights valiosos para profissionais.",
-      "frente": "github-trends",
+      "frente": "ia",
       "author": "João Vitor Pelizer",
       "date": "2026-07-10",
       "tags": "open source, tecnologia, inovação, desenvolvimento, segurança"
@@ -220,46 +94,19 @@
       "slug": "como-llms-realmente-funcionam-o-que-todo-empreendedor-precisa-entender",
       "title": "Como LLMs Funcionam: O Que Todo Empreendedor Precisa Saber",
       "excerpt": "Entenda como LLMs operam e seu impacto nos negócios em 2026.",
-      "frente": "ia-curiosidades",
+      "frente": "ia",
       "author": "Pedro Augusto Ferreira",
       "date": "2026-07-07",
       "tags": "LLMs, Inteligência Artificial, Automação, Negócios, Ética"
     },
     {
-      "slug": "automacao-inteligencia-artificial-empresas-brasil",
-      "title": "Automação com Inteligência Artificial para Empresas no Brasil: Impulsione seu Negócio",
-      "excerpt": "A automação com inteligência artificial está revolucionando a forma como as empresas brasileiras operam. Entenda como implementar essas soluções pode ajudar sua PME a escalar sem a necessidade de contratações.",
-      "frente": "tecnologia e inovação",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-06",
-      "tags": "automação, inteligência artificial, PME, tecnologia"
-    },
-    {
-      "slug": "consultoria-automacao-ia-pequenas-empresas-brasil",
-      "title": "Consultoria em Automação com IA para Pequenas Empresas no Brasil: O Caminho para a Escalabilidade",
-      "excerpt": "A automação com IA é uma solução poderosa para pequenas empresas no Brasil. Descubra como implementá-la para escalar seus negócios sem aumentar os custos.",
-      "frente": "tecnologia e negócios",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-07-06",
-      "tags": "automação, IA, pequenas empresas, consultoria, Brasil"
-    },
-    {
       "slug": "claude-code-na-pratica-como-usar-ia-para-programar-do-zero-ao-deploy",
       "title": "Claude Code na prática: da programação ao deploy",
       "excerpt": "Descubra como usar Claude Code para acelerar o desenvolvimento de software do início ao fim.",
-      "frente": "ia-tools",
+      "frente": "ia",
       "author": "João Vitor Pelizer",
       "date": "2026-07-03",
       "tags": "Claude Code, Inteligência Artificial, Desenvolvimento de Software, Deploy, Automação"
-    },
-    {
-      "slug": "como-estruturar-uma-esteira-de-produtos-digitais-do-zero",
-      "title": "Como estruturar uma esteira de produtos digitais do zero",
-      "excerpt": "Aprenda a criar uma esteira de produtos digitais eficaz para escalar negócios online.",
-      "frente": "lancamentos",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-06-30",
-      "tags": "produtos digitais, infoprodutos, marketing digital, e-learning, lançamento de produtos"
     },
     {
       "slug": "lideranca-baseada-em-evidencias-o-que-a-ciencia-do-comportamento-ensina",
@@ -280,15 +127,6 @@
       "tags": "NR1, riscos psicossociais, saúde mental, gestão de riscos, legislação"
     },
     {
-      "slug": "high-ticket-no-whatsapp-como-estruturar-vendas-acima-de-r5000",
-      "title": "Estratégias para Vendas High Ticket no WhatsApp",
-      "excerpt": "Descubra como estruturar suas vendas acima de R$5.000 pelo WhatsApp.",
-      "frente": "zpay",
-      "author": "João Vitor Pelizer",
-      "date": "2026-06-19",
-      "tags": "vendas, high ticket, WhatsApp, infoprodutores, estratégias"
-    },
-    {
       "slug": "como-automatizar-o-atendimento-de-clinicas-medicas-via-whatsapp-em-2026",
       "title": "Automatização do Atendimento em Clínicas Médicas via WhatsApp em 2026",
       "excerpt": "Descubra como automatizar o atendimento de clínicas médicas através do WhatsApp, aumentando a eficiência e melhorando a experiência do paciente.",
@@ -298,31 +136,13 @@
       "tags": "automação, atendimento médico, WhatsApp, clínicas, transformação digital"
     },
     {
-      "slug": "lancamento-plr-vs-perpetuo-quando-usar-cada-estrategia-em-2026",
-      "title": "Lançamento PLR vs Perpétuo: Estratégias para 2026",
-      "excerpt": "Entenda quando aplicar as estratégias de lançamento PLR e perpétuo para escalar produtos digitais em 2026.",
-      "frente": "lancamentos",
-      "author": "João Vitor Pelizer",
-      "date": "2026-06-12",
-      "tags": "lançamento PLR, lançamentos perpétuos, infoprodutos, marketing digital, produtos digitais"
-    },
-    {
       "slug": "saude-mental-no-trabalho-como-obrigacao-legal-impactos-da-nova-nr1",
-      "title": "Saúde Mental no Trabalho: Obligações Legais da NR1",
+      "title": "Saúde Mental no Trabalho: Obrigações Legais da NR1",
       "excerpt": "Entenda como a nova NR1 impõe responsabilidades legais para a saúde mental nas empresas.",
       "frente": "nr1",
       "author": "Pedro Augusto Ferreira",
       "date": "2026-06-10",
       "tags": "saúde mental, NR1, riscos psicossociais, gestão de RH, segurança do trabalho"
-    },
-    {
-      "slug": "integracao-de-pagamento-com-whatsapp-o-que-os-infoprodutores-precisam-saber",
-      "title": "Integração de Pagamento com WhatsApp para Infoprodutores",
-      "excerpt": "Descubra como a integração de pagamentos via WhatsApp pode transformar as vendas de infoprodutores e otimizar conversões.",
-      "frente": "zpay",
-      "author": "Pedro Augusto Ferreira",
-      "date": "2026-06-09",
-      "tags": "WhatsApp, integração de pagamentos, infoprodutores, vendas online, e-commerce"
     }
   ]
 }
