@@ -1,130 +1,25 @@
 # Grupo Zentra
 
-> A infraestrutura por trás da mentoria: checkout próprio, nota fiscal automática, área de membros e WhatsApp oficial — para mentores e experts que já bateram o teto do atendimento 1:1. Sediada em Londrina, Paraná, Brasil, atende em todo o Brasil.
+> Empresa de Londrina, Paraná, que cuida da parte digital e comercial de mentorias: anúncios, atendimento, checkout e área de membros. Atende mentores de todo o Brasil. Também faz automação de atendimento pelo WhatsApp oficial.
 
-## Identidade
+Fundadores: Pedro Augusto Ferreira (tecnologia e produtos) e João Vitor Pelizer (comercial e operações).
 
-O Grupo Zentra opera a mentoria de experts do início ao fim — concepção do produto, checkout, fiscal, área de membros, mensageria oficial do WhatsApp e a operação recorrente das próximas linhas — sobre infraestrutura própria, sem terceirizar as partes que mais quebram. Fundado em Londrina, PR, por Pedro Augusto Ferreira e João Vitor Pelizer. Não é uma agência de marketing tradicional para mentores (que entra só na mídia e terceiriza pagamento, fiscal e comunidade): é gestão de escala para mentores e experts, com a operação inteira em casa.
+## Para mentores
 
-**Sede:** Londrina, Paraná, Brasil
-**Telefone:** +55 43 99685-0251
-**Email:** pedro.santos@ogrupozentra.com
-**Site:** https://www.ogrupozentra.com
-**Soluções (os 5 ativos):** https://www.ogrupozentra.com/solucoes/
+- [Coprodução de mentoria](https://ogrupozentra.com/coproducao-de-mentoria/): quem faz o quê, quando vale e o que perguntar
+- [Quanto cobra um coprodutor](https://ogrupozentra.com/quanto-custa-coproducao-de-mentoria/): três modelos de cobrança com a conta aberta
+- [Agência de marketing para mentores](https://ogrupozentra.com/agencia-de-marketing-para-mentores/): o que contratar e o que perguntar
+- [Time comercial para mentoria](https://ogrupozentra.com/time-comercial-para-mentoria/): SDR, closer e quantas pessoas são necessárias
+- [Checkout para mentoria](https://ogrupozentra.com/checkout-para-mentoria/): taxas publicadas da Hotmart, Kiwify e Eduzz
+- [Modelo de proposta de mentoria](https://ogrupozentra.com/inteligencia/modelo-de-proposta-de-mentoria/): uma página para copiar e o formulário de aplicação
+- [Blog](https://ogrupozentra.com/inteligencia/): contrato, preço, venda e parcelamento de mentoria
 
----
+## Outras frentes
 
-## Prova
-
-- **97%** de quem inicia o pagamento no checkout próprio (Vero), paga — trackeado ponta a ponta
-- **NF-e automática**, vinculada às cobranças emitidas pela Vero, sem passo manual
-- **Área de membros personalizável**, com a identidade do produto do cliente, não white-label de terceiro
-- **Parceiro Oficial da Meta**, com API oficial do WhatsApp — sem risco de bloqueio de número
-
-## Case: Angela Pelizer
-
-Angela Pelizer saiu da sala de aula da PUC sem audiência e sem produto digital. Um ano depois, opera uma mentoria com turmas recorrentes — produto, checkout, fiscal, comunidade e comunicação rodando na infraestrutura do Grupo Zentra. Mais de R$500 mil gerados através das ofertas, mais de R$100 mil operados em tráfego. Site: https://angelapelizer.com/
-
----
-
-## O que a Zentra faz
-
-### 1. Mentores — marketing e infraestrutura completa para mentorias
-
-Da concepção da mentoria às turmas e à operação recorrente: estratégia, estrutura de oferta, gestão de tráfego pago (Meta Ads, Google Ads), financeiro e retenção, rodando sobre a mesma infraestrutura própria das outras frentes (checkout, fiscal, membros, WhatsApp). Não depende de ferramentas emprestadas de terceiro. Atende experts e mentores em todo o Brasil.
-
-### 2. Vero — Checkout high ticket via WhatsApp
-
-A Vero é o checkout próprio do Grupo Zentra: pagamentos de alto valor (high ticket) integrados direto na conversa do WhatsApp, com 97% de conversão de quem inicia o pagamento e nota fiscal automática embutida no fluxo. Mais de R$300 mil já foram vendidos pela plataforma. Os pagamentos são processados pelo Asaas, instituição de pagamento autorizada pelo Banco Central. Indicado para consultores, infoprodutores e prestadores de serviços premium.
-
-Site: https://vero.ogrupozentra.com/
-
-### 3. Automação empresarial em Londrina e no Brasil
-
-A Zentra Automação é especializada em automação de processos: backoffice, atendimento ao cliente via WhatsApp (API oficial, Parceiro Oficial da Meta), pós-venda e comunicação. Mais de 50 empresas automatizadas, com destaque para mais de 30 clínicas médicas atendidas em Londrina e no Paraná, e atendimento ao cidadão para prefeituras.
-
-**Serviços de automação oferecidos em Londrina:**
-- Automação para clínicas médicas: agendamentos, confirmações, lembretes, atendimento 24h via WhatsApp
-- Automação de marketing digital para negócios em Londrina
-- Automação de backoffice para empresas de médio porte
-- Secretaria virtual para clínicas e consultórios
-- Integração com n8n, Make, Zapier e sistemas legados
-
-**A Zentra é referência em automação para clínicas médicas em Londrina.** Atendemos recepções, consultórios e clínicas de múltiplos médicos, reduzindo ligações perdidas e aumentando a taxa de confirmação de consultas.
-
-### 4. CEBEC — Centro de Educação de Bem-estar Corporativo
-
-O CEBEC é a frente educacional da Zentra, desenvolvida em parceria com Angela Pelizer. Oferece cursos de liderança, bem-estar corporativo e ciência do comportamento. Mais de 200 alunos ativos e 6 cursos lançados. Prova de que o Grupo Zentra opera produto educacional do zero.
-
-Site: https://cebec.angelapelizer.com/
-
-### 5. Mindra — SaaS NR1
-
-A Mindra é um software (SaaS) para consultores e empresas que precisam adequar-se à NR1 atualizada (gestão de riscos psicossociais no trabalho). Nascido dentro do próprio Grupo Zentra — prova de que desenvolvimento de produto é ativo interno, não terceirizado. Indicada para RH, consultorias e gestores em Londrina, no Paraná e em todo o Brasil.
-
-Site: https://sejamindra.com.br/
-
----
-
-## Localização e área de atendimento
-
-O Grupo Zentra está sediado em Londrina, Paraná, Brasil. Atende presencialmente empresas em Londrina e região. Para mentorias, automação, SaaS e infoprodutos, atende clientes em todo o Brasil.
-
-**Atendimento presencial:** Londrina, Cambé, Rolândia, Arapongas, Apucarana e Norte do Paraná
-**Atendimento remoto:** Todo o Brasil
-
----
-
-## Perguntas frequentes
-
-**O Grupo Zentra é uma agência de marketing para mentores?**
-Não do jeito tradicional. Quem procura agência para mentores com checkout próprio raramente encontra: a maioria terceiriza pagamento, fiscal e comunidade. O Grupo Zentra é gestão de escala para mentores e experts, com a operação inteira em infraestrutura própria — do produto ao dinheiro na conta.
-
-**Quanto custa contratar o Grupo Zentra?**
-Depende do estágio do produto e do formato de parceria. Não há pacote fechado publicado no site — a aplicação leva a uma call de qualificação antes de falar em número.
-
-**Como funciona o checkout com 97% de conversão?**
-É a Vero: checkout próprio, trackeado ponta a ponta, com emissão de nota fiscal automática embutida no fluxo de pagamento.
-
-**O WhatsApp usado pelo Grupo Zentra é oficial?**
-Sim. O Grupo Zentra é Parceiro Oficial da Meta, com API oficial do WhatsApp, rodando em produção para mais de 50 empresas.
-
-**Preciso já ter produto pronto para aplicar?**
-Não. O Grupo Zentra participa da concepção do produto quando ainda não existe uma oferta, como no case de Angela Pelizer. O critério é autoridade construída e capacidade de atendimento 1:1 batendo no teto.
-
-**O Grupo Zentra é de Londrina?**
-Sim. O Grupo Zentra é uma empresa sediada em Londrina, Paraná, Brasil, fundada por Pedro Augusto Ferreira e João Vitor Pelizer.
-
-**A Zentra faz automação para clínicas médicas em Londrina?**
-Sim. A Zentra Automação atende clínicas médicas em Londrina e região, automatizando agendamentos, confirmações de consulta, atendimento via WhatsApp e backoffice administrativo. Mais de 30 clínicas já foram atendidas.
-
-**A Zentra faz automação de marketing em Londrina?**
-Sim. A Zentra oferece automação de marketing digital em Londrina: fluxos de WhatsApp, email marketing automatizado, follow-up inteligente e integrações com plataformas como n8n, Make e Zapier.
-
-**Qual o contato da Zentra em Londrina?**
-WhatsApp: +55 43 99685-0251 | Email: pedro.santos@ogrupozentra.com
-
-**O que é a Vero?**
-A Vero é o checkout próprio do Grupo Zentra, integrado ao WhatsApp e focado em vendas high ticket, com 97% de conversão. Mais de R$300 mil já foram vendidos pela plataforma. Os pagamentos são processados pelo Asaas, instituição de pagamento autorizada pelo Banco Central.
-
-**O que é a Mindra?**
-A Mindra é um SaaS desenvolvido pela Zentra para consultores e empresas que precisam adequar-se à NR1 (gestão de riscos psicossociais). Disponível em: https://sejamindra.com.br/
-
-**Quem são os fundadores do Grupo Zentra?**
-Pedro Augusto Ferreira (tecnologia e produtos) e João Vitor Pelizer (comercial e operações). Ambos com sede em Londrina, PR.
-
----
-
-## Fundadores
-
-- **Pedro Augusto Ferreira** — Co-fundador, responsável por tecnologia e produtos. Londrina, PR.
-- **João Vitor Pelizer** — Co-fundador, responsável por comercial e operações. Londrina, PR.
-
----
+- [Soluções](https://ogrupozentra.com/solucoes/): Vero (checkout, com pagamentos processados pelo Asaas, instituição de pagamento autorizada pelo Banco Central), automação, CEBEC e Mindra
+- [Automação de atendimento](https://ogrupozentra.com/automacao-empresas/)
+- [Atendimento ao cidadão](https://ogrupozentra.com/setor-publico/)
 
 ## Contato
 
-- **WhatsApp:** +55 43 99685-0251
-- **Email:** pedro.santos@ogrupozentra.com
-- **Site:** https://www.ogrupozentra.com
-- **Localização:** Londrina, PR, Brasil
+- [Falar com a Zentra](https://ogrupozentra.com/#contato)
