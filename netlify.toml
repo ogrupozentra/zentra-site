@@ -51,3 +51,9 @@
   for = "/inteligencia/posts.json"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/p/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+    Referrer-Policy = "no-referrer"
