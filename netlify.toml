@@ -52,12 +52,6 @@
   [headers.values]
     X-Robots-Tag = "noindex"
 
-[[redirects]]
-  from = "/_ar/*"
-  to = "https://6b2fd2b648378dea5389eafb--ogrupozentra.netlify.app/:splat"
-  status = 200
-  force = true
-
 [[headers]]
   for = "/p/*"
   [headers.values]
